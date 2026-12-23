@@ -1,0 +1,17 @@
+__pycache__/
+.venv/
+.env
+bin/
+results/
+*.csv
+!examples/ligands.csv
+*.pt
+*.pkl
+
+models/
+*.pth
+*.pb
+*.fa
+*.fasta
+run.json
+*.zip
