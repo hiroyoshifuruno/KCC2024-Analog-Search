@@ -1,0 +1,14 @@
+{
+  "LICENSE": "d5169e6585c278783dc0ac6d58185c840023e9ca335238ff55077039c01e2133",
+  "rebadd/BA_module/interface.py": "768fd3f7aadc7d2f735d7e9144d837ecfbd0787f89b9a6a464b8a47aebfa367d",
+  "rebadd/BA_module/__init__.py": "04401c85b82f2c00d10ca8f00e7bbde999d273ba106b908d2a3e4de3ea7260ca",
+  "rebadd/BA_module/ckpt/rebadd-dta_merged.pt": "2a6806a4f57c0eb35ec31a42af921e770b04799e86494a03fac457984ddf7345",
+  "rebadd/BA_module/ckpt/Sequence_voca.txt": "f7492bc43509cf94e751d206030ec9882090210dc4cebe34d6a03c067c2887cb",
+  "rebadd/BA_module/ckpt/SMILES_voca.txt": "04f549356dd974d3af37917fff1480a59cf85b48e8f3971a30de1f888888275b",
+  "rebadd/BA_module/module/DNN.py": "12e19393bc5400edce1c11efa11d013e44a9a0f5e73a6a3408cafcca1e445617",
+  "rebadd/BA_module/module/RNN.py": "6b81198e07267bba85516af38ff25fc823cbb511a55fad00bfb845488c186bbd",
+  "rebadd/BA_module/module/voca.py": "0264a832062fd61e75074fefb87cf4b0639d35c68ed8e951ad4f309769511ce2",
+  "rebadd/RA_module/models/DNN_chembl_fcfp_counts/model.tf/saved_model.pb": "5c24b37b8a946290d48e1e711fa5387f2a5640a07a7088ec59d19918c46291a5",
+  "rebadd/RA_module/models/DNN_chembl_fcfp_counts/model.tf/variables/variables.data-00000-of-00001": "26a7f39a30c9e841d2b5ef1810c3462fe65057d132672c0413c40c3ca04f5158",
+  "rebadd/RA_module/models/DNN_chembl_fcfp_counts/model.tf/variables/variables.index": "deb94d01d614975108163947ca0916155d0387ccfdd4fcbfebfed8d35e667fba"
+}
